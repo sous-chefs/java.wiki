@@ -1,6 +1,6 @@
 Please put ideas or feature requests here.
 
-dhoer - I would like to see some of the enhancements in java_se merged into java cookbook:
+dhoer - I would like to see some of the features in java_se make there way into java cookbook:
 - Allow for downloads directly from Oracle on all supported platforms
 - Can specify an alternative URI directory to download from
 - Make it lightweight, no cookbook dependencies
