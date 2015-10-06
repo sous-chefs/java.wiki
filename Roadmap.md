@@ -1,5 +1,11 @@
 Please put ideas or feature requests here.
 
+dhoer - I would like to see some of the enhancements in java_se merged into java cookbook:
+- Allow for downloads directly from Oracle on all supported platforms
+- Can specify an alternative URI directory to download from
+- Make it lightweight, no cookbook dependencies
+- Add ability to skip Java installation
+
 # Java Cookbook 2.0
 - Remove java_ark in favor of ark?
 - JDK7 Default in 2.0
